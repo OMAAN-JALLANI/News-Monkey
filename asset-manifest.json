@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/News-Monkey/static/css/main.04a59a79.css",
+    "main.js": "/News-Monkey/static/js/main.3267eb00.js",
+    "static/js/453.9ebfeca7.chunk.js": "/News-Monkey/static/js/453.9ebfeca7.chunk.js",
+    "static/media/image-not-found.png": "/News-Monkey/static/media/image-not-found.35f9d0c76620d183eff5.png",
+    "static/media/logo.jpg": "/News-Monkey/static/media/logo.4e702e8061ed4a0b14ac.jpg",
+    "static/media/loading.gif": "/News-Monkey/static/media/loading.32c56a91eb972cffc9f1.gif",
+    "index.html": "/News-Monkey/index.html",
+    "main.04a59a79.css.map": "/News-Monkey/static/css/main.04a59a79.css.map",
+    "main.3267eb00.js.map": "/News-Monkey/static/js/main.3267eb00.js.map",
+    "453.9ebfeca7.chunk.js.map": "/News-Monkey/static/js/453.9ebfeca7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.04a59a79.css",
+    "static/js/main.3267eb00.js"
+  ]
+}
