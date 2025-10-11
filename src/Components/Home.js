@@ -1,14 +1,37 @@
-import React from 'react';
+import React from "react";
+import { useNavigate } from "react-router-dom";
 
-const Home = (props) => {
+const categories = [
+  "business",
+  "entertainment",
+  "general",
+  "health",
+  "science",
+  "sports",
+  "technology",
+];
+
+const Home = () => {
+  const navigate = useNavigate();
+
+  const handleCategoryClick = (category) => {
+    navigate(`/news/${category}`);
+  };
+
   return (
-    <div className="home-container">
-      <div className="overlay">
-        <h1 className="headline">Stay Informed with Omaan's News</h1>
-        <p className="subtext">Get the latest headlines from trusted sources in one click.</p>
-        <a href="/news">
-          <button className="explore-btn"  >Explore News</button>
-        </a>
+    <div className="container" style={{ marginTop: "100px", textAlign: "center" }}>
+      <h2>Welcome to News App</h2>
+      <p>Select a category to get started:</p>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", justifyContent: "center" }}>
+        {categories.map((cat, i) => (
+          <button
+            key={i}
+            className="btn btn-primary"
+            onClick={() => handleCategoryClick(cat)}
+          >
+            {cat.toUpperCase()}
+          </button>
+        ))}
       </div>
     </div>
   );

@@ -17,18 +17,9 @@ const navItems = [
 
 const Navbar = () => {
   return (
-    <nav className="navbar fixed-top navbar-expand-lg " style={{
-      backgroundColor: "#dc3546",
-    }}>
+    <nav className="navbar fixed-top navbar-expand-lg" style={{ backgroundColor: "#dc3546" }}>
       <div className="container-fluid">
-        <div
-          className="logo"
-          style={{
-            height: "40px",
-            display: "flex",
-            alignItems: "center",
-          }}
-        >
+        <div className="logo" style={{ height: "40px", display: "flex", alignItems: "center" }}>
           <img src={logo} alt="logo" style={{ maxHeight: "100%", maxWidth: "100%" }} />
         </div>
         <button
